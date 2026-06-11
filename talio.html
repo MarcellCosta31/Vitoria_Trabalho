@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tálio (Tl) | Elemento 81</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a1f1a 0%, #0a1a1f 100%);
+            font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;
+            color: #eef4ff;
+            min-height: 100vh;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            background: linear-gradient(135deg, #b8f2d0, #9fdfb5);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #1e4a3a;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        .element-image-section {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .element-image {
+            max-width: 100%;
+            max-height: 350px;
+            border-radius: 1.5rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            border: 2px solid #6bcb9e;
+            transition: transform 0.3s;
+            object-fit: cover;
+        }
+
+        .element-image:hover {
+            transform: scale(1.02);
+        }
+
+        .image-caption {
+            margin-top: 0.8rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .info-card {
+            background: rgba(12, 35, 30, 0.7);
+            backdrop-filter: blur(12px);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 1.5rem 0;
+            border-left: 6px solid #6bcb9e;
+        }
+
+        .discoverer-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .discoverer-image {
+            flex: 0 0 180px;
+            text-align: center;
+        }
+
+        .discoverer-image img {
+            width: 100%;
+            max-width: 160px;
+            border-radius: 50%;
+            border: 3px solid #6bcb9e;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            background: #2a5a4a;
+        }
+
+        .discoverer-text {
+            flex: 1;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .detail-box {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 1.2rem;
+            border-radius: 1.5rem;
+        }
+
+        .curiosity {
+            background: linear-gradient(115deg, #0a261e, #0c2b22);
+            border-radius: 1.8rem;
+            padding: 1.5rem;
+            border: 1px solid #6bcb9e;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            opacity: 0.7;
+        }
+
+        .info-card h2 {
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .detail-box h3 {
+            margin-bottom: 0.8rem;
+            color: #b8f2d0;
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2.5rem; }
+            .discoverer-section { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>Tálio</h1>
+        <div class="badge">Tl · Número Atômico 81 · Massa 204,38 u</div>
+    </div>
+
+    <div class="element-image-section">
+        <img class="element-image" 
+             src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Thallium_pieces_in_ampoule.jpg/500px-Thallium_pieces_in_ampoule.jpg" 
+             alt="Pedra de Tálio metálico"
+             onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Thallium.jpg/640px-Thallium.jpg'">
+        <div class="image-caption">🔘 Tálio metálico — aspecto acinzentado que oxida rapidamente ao ar</div>
+    </div>
+
+    <div class="info-card">
+        <h2>🔬 Descoberta & História</h2>
+        <div class="discoverer-section">
+            <div class="discoverer-image">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Sir_William_Crookes_1906.jpg" 
+                     alt="William Crookes"
+                     onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Sir_William_Crookes_1906_retouched.jpg/200px-Sir_William_Crookes_1906_retouched.jpg'">
+                <p style="margin-top: 10px; font-size: 0.9rem;">Sir William Crookes<br>(1832–1919)</p>
+            </div>
+            <div class="discoverer-text">
+                <p><strong>Descobridor:</strong> William Crookes (1861).</p>
+                <p>Foi descoberto em 1861 por William Crookes através da análise espectroscópica. Ao observar uma chama verde brilhante no espectro de resíduos de selênio, identificou um novo elemento, batizado em referência ao "broto verde" (thallos). Crookes foi um importante químico e físico britânico, também conhecido por suas pesquisas em tubos de raios catódicos.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-2col">
+        <div class="detail-box">
+            <h3>⚙️ Propriedades</h3>
+            <p>✓ Metal macio e acinzentado.<br>
+            ✓ Muito tóxico, sem cheiro ou sabor.<br>
+            ✓ Oxida facilmente ao ar, formando uma camada escura.<br>
+            ✓ Reage com ácidos.<br>
+            ✓ Ponto de fusão relativamente baixo (304°C).</p>
+        </div>
+        <div class="detail-box">
+            <h3>💡 Aplicações</h3>
+            <p>• Equipamentos eletrônicos (fotocélulas).<br>
+            • Vidros especiais com alto índice de refração.<br>
+            • Detectores de radiação infravermelha.<br>
+            • Compostos usados no passado como raticidas (uso proibido atualmente).<br>
+            • Em supercondutores de alta temperatura.</p>
+        </div>
+    </div>
+
+    <div class="curiosity">
+        <h2>🌿 Curiosidade</h2>
+        <p>Seu nome vem da palavra grega <strong>thallos</strong>, que significa <strong>"broto verde"</strong>, devido à intensa linha verde espectral que revelou sua existência. O tálio é extremamente venenoso, sendo chamado de "veneno dos ladrões" em algumas obras policiais. Foi usado em vários casos famosos de envenenamento no século XX.</p>
+    </div>
+
+    <div class="info-card">
+        <h2>⚠️ Toxicidade</h2>
+        <p>O tálio é um dos metais mais tóxicos conhecidos. A exposição causa perda de cabelo, danos nos nervos e pode ser fatal. Por isso seu uso é restrito, e muitos países proíbem produtos com tálio. O antídoto é o azul da Prússia, que sequestra o íon tálio.</p>
+    </div>
+    <footer>Elemento 81 – Tálio (Tl) | Descoberto por espectroscopia em 1861</footer>
+</div>
+</body>
+</html>

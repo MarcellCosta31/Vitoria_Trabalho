@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chumbo (Pb) | Elemento 82</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e1b2a 0%, #14121e 100%);
+            font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;
+            color: #eef4ff;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            background: linear-gradient(135deg, #cdc9e6, #a9a2d4);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .badge {
+            background: #2a2742;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            display: inline-block;
+        }
+
+        .element-image-section {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .element-image {
+            max-width: 100%;
+            max-height: 350px;
+            border-radius: 1.5rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            border: 2px solid #b0a0e0;
+            transition: transform 0.3s;
+        }
+
+        .element-image:hover {
+            transform: scale(1.02);
+        }
+
+        .image-caption {
+            margin-top: 0.8rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .info-card {
+            background: rgba(20, 18, 38, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 1.5rem 0;
+            border-left: 6px solid #b0a0e0;
+        }
+
+        .discoverer-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .discoverer-image {
+            flex: 0 0 200px;
+            text-align: center;
+        }
+
+        .discoverer-image img {
+            width: 100%;
+            max-width: 180px;
+            border-radius: 1rem;
+            border: 3px solid #b0a0e0;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            background: #3a3555;
+            transition: transform 0.3s;
+        }
+
+        .discoverer-image img:hover {
+            transform: scale(1.05);
+        }
+
+        .discoverer-text {
+            flex: 1;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .detail-box {
+            background: rgba(0, 0, 0, 0.45);
+            padding: 1.2rem;
+            border-radius: 1.5rem;
+        }
+
+        .curiosity {
+            background: linear-gradient(115deg, #1c1935, #252242);
+            border-radius: 1.8rem;
+            padding: 1.5rem;
+            border: 1px solid #b0a0e0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            opacity: 0.7;
+        }
+
+        .info-card h2 {
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .detail-box h3 {
+            color: #cdc9e6;
+            margin-bottom: 0.8rem;
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2.5rem; }
+            .discoverer-section { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>Chumbo</h1>
+        <div class="badge">Pb · Número Atômico 82 · Massa 207,2 u</div>
+    </div>
+
+    <div class="element-image-section">
+        <img class="element-image" 
+             src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lead_electrolytic_and_1cm3_cube.jpg/500px-Lead_electrolytic_and_1cm3_cube.jpg" 
+             alt="Chumbo metálico e cubo de 1cm³"
+             onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Lead_shielding.jpg/640px-Lead_shielding.jpg'">
+        <div class="image-caption">🔩 Chumbo metálico — denso, macio e resistente à corrosão</div>
+    </div>
+
+    <div class="info-card">
+        <h2>🏛️ História e uso antigo</h2>
+        <div class="discoverer-section">
+            <div class="discoverer-image">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/960px-Statue-Augustus.jpg" 
+                     alt="Tubulação romana de chumbo"
+                     onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Roman_lead_pipe_Roman_Baths_of_Bath_%282%29.jpg/400px-Roman_lead_pipe_Roman_Baths_of_Bath_%282%29.jpg'">
+                <p style="margin-top: 10px; font-size: 0.9rem;">🏛️ Tubulação romana de chumbo<br>Legado do Império Romano</p>
+            </div>
+            <div class="discoverer-text">
+                <p><strong>Descobridor:</strong> Desconhecido (utilizado pela humanidade há milhares de anos).</p>
+                <p>O chumbo foi amplamente utilizado pelos romanos em encanamentos (daí a palavra "plumbing"), construções, utensílios e até mesmo em utensílios de cozinha e canos de água, sem saber de sua toxicidade. Objetos de chumbo datam de 6500 a.C. na Anatólia. Os egípcios o usavam em esmaltes e ornamentos. A palavra "plumbum" deu origem ao símbolo Pb e também à palavra "plumber" (encanador).</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-2col">
+        <div class="detail-box">
+            <h3>⚙️ Características físicas</h3>
+            <p>✓ Metal pesado e extremamente macio (riscável com unha).<br>
+            ✓ Cor cinza-azulada quando recentemente cortado.<br>
+            ✓ Muito resistente à corrosão.<br>
+            ✓ Alta densidade (11,34 g/cm³).<br>
+            ✓ Excelente absorção de radiação.</p>
+        </div>
+        <div class="detail-box">
+            <h3>💡 Aplicações modernas</h3>
+            <p>• Baterias automotivas (ácido-chumbo).<br>
+            • Blindagem contra radiação (coletes, barreiras hospitalares).<br>
+            • Pesos, munições e lastro de navios.<br>
+            • Proteção em cabos subterrâneos.<br>
+            • Ligas para solda e revestimentos.</p>
+        </div>
+    </div>
+
+    <div class="curiosity">
+        <h2>🔤 Curiosidade etimológica</h2>
+        <p>O símbolo <strong>Pb</strong> vem do latim <strong>Plumbum</strong>. A palavra "chumbo" em português tem origem no latim "plumbum". O planeta Plutão recebeu esse nome justamente por causa do chumbo, e a expressão "peso de chumbo" é usada até hoje. O chumbo também deu nome ao encanador ("plumber" em inglês).</p>
+    </div>
+
+    <div class="info-card">
+        <h2>⚠️ Toxicidade e Legislação</h2>
+        <p>O chumbo é cumulativo no organismo, afetando o sistema nervoso, principalmente crianças. Por isso, foi banido das tintas, gasolina e encanamentos residenciais. A intoxicação por chumbo é chamada de saturnismo. Hoje a reciclagem de baterias é a principal fonte de chumbo secundário, com mais de 80% de todo o chumbo sendo reciclado.</p>
+    </div>
+    <footer>Elemento 82 – Chumbo (Pb) | Metal pesado com história milenar</footer>
+</div>
+</body>
+</html>

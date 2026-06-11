@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Tabela Periódica Especial | Mercúrio, Tálio, Chumbo & Bismuto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0a1a2e 0%, #0c1f2f 100%);
+            font-family: 'Segoe UI', 'Poppins', 'Inter', system-ui, -apple-system, 'Roboto', sans-serif;
+            color: #eef4ff;
+            min-height: 100vh;
+            padding: 2rem 1.5rem;
+        }
+
+        /* container principal */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* cabeçalho elegante */
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            background: linear-gradient(135deg, #FFD966, #6ab0f5, #9f7aea);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #b9d0f0;
+            margin-top: 0.6rem;
+            border-bottom: 1px dashed rgba(100, 150, 250, 0.4);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* grid de cards dos elementos - navegação principal */
+        .element-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.8rem;
+            margin-bottom: 3rem;
+        }
+
+        .element-card {
+            background: rgba(20, 35, 55, 0.7);
+            backdrop-filter: blur(12px);
+            border-radius: 2rem;
+            padding: 1.2rem 1.8rem;
+            width: 160px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            border: 1px solid rgba(110, 170, 250, 0.4);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .element-card:hover {
+            transform: translateY(-8px);
+            border-color: #f5c542;
+            background: rgba(30, 50, 75, 0.9);
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.5);
+        }
+
+        .element-symbol {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(145deg, #f9f3d9, #ffe6b3);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: 2px;
+        }
+
+        .element-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 8px 0 4px;
+        }
+
+        .element-number {
+            font-size: 0.9rem;
+            background: #2a415e;
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-weight: 500;
+        }
+
+        /* painel principal da informação */
+        .info-panel {
+            background: rgba(12, 25, 40, 0.75);
+            backdrop-filter: blur(16px);
+            border-radius: 3rem;
+            border: 1px solid rgba(255, 215, 100, 0.5);
+            padding: 2rem 2rem 2.5rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 25px 45px -12px black;
+        }
+
+        .element-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 2px solid #f5b642;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .element-title {
+            display: flex;
+            align-items: baseline;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .element-title h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #fff6e0, #ffd966);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .element-title span {
+            font-size: 1.3rem;
+            background: #1e3a5f;
+            padding: 5px 14px;
+            border-radius: 40px;
+            font-weight: 500;
+        }
+
+        .atomic-mass {
+            font-size: 1.2rem;
+            background: #14273e;
+            padding: 6px 15px;
+            border-radius: 80px;
+            font-family: monospace;
+            letter-spacing: 0.5px;
+        }
+
+        /* grid de detalhes */
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.6rem;
+            margin-bottom: 2rem;
+        }
+
+        .detail-card {
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 1.8rem;
+            padding: 1.3rem 1.5rem;
+            border-left: 5px solid #f5b642;
+            transition: 0.2s;
+        }
+
+        .detail-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: #ffdd99;
+        }
+
+        .detail-card p {
+            line-height: 1.5;
+            font-size: 1rem;
+            color: #e2ecff;
+        }
+
+        .curiosity-box {
+            background: linear-gradient(115deg, #071a2b, #102a41);
+            border-radius: 1.8rem;
+            padding: 1.3rem 1.8rem;
+            margin-top: 1rem;
+            border: 1px solid #f5b64270;
+        }
+
+        .curiosity-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-info {
+            text-align: center;
+            margin-top: 2.5rem;
+            font-size: 0.85rem;
+            color: #8aaee0;
+        }
+
+        button {
+            background: none;
+            border: none;
+            color: inherit;
+        }
+
+        @media (max-width: 680px) {
+            body {
+                padding: 1rem;
+            }
+            .element-title h2 {
+                font-size: 2rem;
+            }
+            .element-header {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .detail-card h3 {
+                font-size: 1.2rem;
+            }
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+        }
+
+        /* animação de entrada sutil */
+        .fade-in {
+            animation: fadeSlide 0.45s ease-out;
+        }
+
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* tooltip / interação */
+        .element-card.active {
+            border-color: #f5b642;
+            background: rgba(55, 85, 120, 0.9);
+            box-shadow: 0 0 0 3px rgba(245, 182, 66, 0.4);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>✨ Metais & Mistérios ✨</h1>
+        <p>Elementos 80 · 81 · 82 · 83 | Mercúrio · Tálio · Chumbo · Bismuto</p>
+    </div>
+
+    <!-- Navegação interativa (cards dos elementos) -->
+    <div class="element-grid" id="elementGrid"></div>
+
+    <!-- Painel de informações dinâmico -->
+    <div class="info-panel" id="infoPanel">
+        <!-- O conteúdo será preenchido via JavaScript -->
+        <div style="text-align: center; padding: 2rem;">
+            <span style="font-size: 2rem;">🧪</span>
+            <p style="margin-top: 1rem;">Clique em qualquer elemento acima para explorar suas propriedades, história e curiosidades.</p>
+        </div>
+    </div>
+    <div class="footer-info">
+        ⚛️ Tabela interativa · Dados atualizados · Design imersivo
+    </div>
+</div>
+
+<script>
+    // ---------- BASE DE DADOS DOS ELEMENTOS ----------
+    const elementosData = {
+        80: {
+            nome: "Mercúrio",
+            simbolo: "Hg",
+            numeroAtomico: 80,
+            massaAtomica: "200,59 u",
+            descobridor: "Desconhecido (civilizações antigas: egípcios, chineses e romanos)",
+            historia: "O mercúrio é conhecido desde a Antiguidade e foi utilizado em medicina, mineração e alquimia.",
+            caracteristicas: "Único metal líquido em temperatura ambiente. Cor prateada e brilhante. Altamente tóxico.",
+            utilizacoes: "Termômetros (antigamente). Lâmpadas fluorescentes. Equipamentos científicos.",
+            curiosidade: "O símbolo Hg vem do latim Hydrargyrum, que significa 'prata líquida'.",
+            corDestaque: "#c0d4f0"
+        },
+        81: {
+            nome: "Tálio",
+            simbolo: "Tl",
+            numeroAtomico: 81,
+            massaAtomica: "204,38 u",
+            descobridor: "William Crookes (1861)",
+            historia: "Foi descoberto em 1861 por William Crookes através da análise espectroscópica.",
+            caracteristicas: "Metal macio e acinzentado. Muito tóxico. Oxida facilmente ao entrar em contato com o ar.",
+            utilizacoes: "Equipamentos eletrônicos. Vidros especiais. Detectores de radiação.",
+            curiosidade: "Seu nome vem da palavra grega thallos, que significa 'broto verde'.",
+            corDestaque: "#b9d2b1"
+        },
+        82: {
+            nome: "Chumbo",
+            simbolo: "Pb",
+            numeroAtomico: 82,
+            massaAtomica: "207,2 u",
+            descobridor: "Desconhecido (utilizado há milhares de anos)",
+            historia: "Foi amplamente utilizado pelos romanos em encanamentos, construções e utensílios.",
+            caracteristicas: "Metal pesado e macio. Cor cinza-azulada. Resistente à corrosão.",
+            utilizacoes: "Baterias automotivas. Blindagem contra radiação. Pesos e munições.",
+            curiosidade: "O símbolo Pb vem do latim Plumbum.",
+            corDestaque: "#b0c4de"
+        },
+        83: {
+            nome: "Bismuto",
+            simbolo: "Bi",
+            numeroAtomico: 83,
+            massaAtomica: "208,98 u",
+            descobridor: "Claude François Geoffroy (1753)",
+            historia: "Conhecido desde a Idade Média, foi confundido por muito tempo com o chumbo e o estanho. Em 1753, Claude François Geoffroy demonstrou que era um elemento diferente.",
+            caracteristicas: "Metal branco-prateado. Frágil e cristalino. Baixa toxicidade em comparação com outros metais pesados.",
+            utilizacoes: "Medicamentos para problemas estomacais. Cosméticos. Ligas metálicas especiais.",
+            curiosidade: "Os cristais de bismuto formam estruturas geométricas coloridas muito bonitas e são bastante procurados por colecionadores.",
+            corDestaque: "#e6c8a0"
+        }
+    };
+
+    // Ordem dos elementos para exibição no grid
+    const elementoIds = [80, 81, 82, 83];
+
+    // Referências DOM
+    const gridContainer = document.getElementById('elementGrid');
+    const infoPanel = document.getElementById('infoPanel');
+
+    // Variável para guardar elemento ativo
+    let elementoAtivo = 80;  // mercúrio padrão
+
+    // Função para renderizar os cards de navegação
+    function renderGrid() {
+        gridContainer.innerHTML = '';
+        elementoIds.forEach(id => {
+            const el = elementosData[id];
+            if (!el) return;
+            const card = document.createElement('div');
+            card.className = 'element-card';
+            if (elementoAtivo === id) card.classList.add('active');
+            card.setAttribute('data-id', id);
+            card.innerHTML = `
+                <div class="element-symbol">${el.simbolo}</div>
+                <div class="element-name">${el.nome}</div>
+                <div class="element-number">${el.numeroAtomico}</div>
+            `;
+            card.addEventListener('click', (e) => {
+                e.stopPropagation();
+                setActiveElement(id);
+            });
+            gridContainer.appendChild(card);
+        });
+    }
+
+    // Função principal que atualiza o painel com as informações do elemento escolhido
+    function updateInfoPanel(elementId) {
+        const el = elementosData[elementId];
+        if (!el) return;
+
+        // Aplicando uma animação suave ao painel
+        infoPanel.style.opacity = '0';
+        setTimeout(() => {
+            // Monta o HTML estruturado e bonito
+            const htmlContent = `
+                <div class="fade-in">
+                    <div class="element-header">
+                        <div class="element-title">
+                            <h2>${el.nome} (${el.simbolo})</h2>
+                            <span>Nº atômico ${el.numeroAtomico}</span>
+                        </div>
+                        <div class="atomic-mass">
+                            ⚛️ Massa: ${el.massaAtomica}
+                        </div>
+                    </div>
+
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <h3>🔍 Descobridor</h3>
+                            <p>${el.descobridor}</p>
+                        </div>
+                        <div class="detail-card">
+                            <h3>📜 História & Contexto</h3>
+                            <p>${el.historia}</p>
+                        </div>
+                        <div class="detail-card">
+                            <h3>⚙️ Características</h3>
+                            <p>${el.caracteristicas}</p>
+                        </div>
+                        <div class="detail-card">
+                            <h3>💡 Utilizações</h3>
+                            <p>${el.utilizacoes}</p>
+                        </div>
+                    </div>
+
+                    <div class="curiosity-box">
+                        <h3>✨ Curiosidade especial ✨</h3>
+                        <p style="font-size: 1.05rem; font-weight: 400;">${el.curiosidade}</p>
+                    </div>
+                    
+                    <div style="margin-top: 1.2rem; font-size: 0.85rem; text-align: right; opacity: 0.7;">
+                        <span>🔬 Elemento #${el.numeroAtomico} · Tabela Periódica Viva</span>
+                    </div>
+                </div>
+            `;
+            infoPanel.innerHTML = htmlContent;
+            infoPanel.style.opacity = '1';
+        }, 80);
+    }
+
+    // Define elemento ativo, atualiza grid destacando e painel com informações
+    function setActiveElement(id) {
+        if (elementoAtivo === id) return;
+        elementoAtivo = id;
+        // Atualiza classe active nos cards
+        const allCards = document.querySelectorAll('.element-card');
+        allCards.forEach(card => {
+            const cardId = parseInt(card.getAttribute('data-id'));
+            if (cardId === id) {
+                card.classList.add('active');
+            } else {
+                card.classList.remove('active');
+            }
+        });
+        // Atualiza painel
+        updateInfoPanel(id);
+    }
+
+    // Pré-carregar o primeiro elemento (Mercúrio) quando a página carregar
+    function initializePage() {
+        renderGrid();
+        // Forçar exibição do primeiro elemento da lista (mercúrio)
+        const primeiroId = elementoIds[0]; // 80
+        elementoAtivo = primeiroId;
+        updateInfoPanel(primeiroId);
+        // garantir que o active está sincronizado
+        const cards = document.querySelectorAll('.element-card');
+        cards.forEach(card => {
+            const cid = parseInt(card.getAttribute('data-id'));
+            if(cid === primeiroId) card.classList.add('active');
+        });
+    }
+
+    // Evento para garantir responsividade e nenhum problema de animação
+    window.addEventListener('load', initializePage);
+</script>
+</body>
+</html>

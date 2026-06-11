@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bismuto (Bi) | Elemento 83</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1f2c 0%, #10141f 100%);
+            font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;
+            color: #f0ecdd;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            background: linear-gradient(135deg, #f7e5b5, #dcb570, #f2da9c);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .badge {
+            background: #2a2a44;
+            display: inline-block;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            margin-top: 0.5rem;
+        }
+
+        .element-image-section {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .element-image {
+            max-width: 100%;
+            max-height: 350px;
+            border-radius: 1.5rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            border: 2px solid #e7c97c;
+            transition: transform 0.3s;
+        }
+
+        .element-image:hover {
+            transform: scale(1.02);
+        }
+
+        .image-caption {
+            margin-top: 0.8rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .info-card {
+            background: rgba(22, 28, 45, 0.75);
+            backdrop-filter: blur(12px);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 1.5rem 0;
+            border-left: 6px solid #e7c97c;
+        }
+
+        .discoverer-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .discoverer-image {
+            flex: 0 0 180px;
+            text-align: center;
+        }
+
+        .discoverer-image img {
+            width: 100%;
+            max-width: 160px;
+            border-radius: 50%;
+            border: 3px solid #e7c97c;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            background: #3a3555;
+        }
+
+        .discoverer-text {
+            flex: 1;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .detail-box {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 1.2rem;
+            border-radius: 1.5rem;
+        }
+
+        .curiosity {
+            background: linear-gradient(115deg, #1f243c, #292f4a);
+            border-radius: 1.8rem;
+            padding: 1.5rem;
+            border: 1px solid #e7c97c;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            opacity: 0.7;
+        }
+
+        .info-card h2 {
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .detail-box h3 {
+            color: #f5e2b0;
+            margin-bottom: 0.8rem;
+        }
+
+        .crystal-icon {
+            font-size: 3rem;
+            letter-spacing: 8px;
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2.5rem; }
+            .discoverer-section { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>Bismuto</h1>
+        <div class="badge">Bi · Número Atômico 83 · Massa 208,98 u</div>
+    </div>
+
+    <div class="element-image-section">
+        <img class="element-image" 
+             src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Wismut_Kristall_und_1cm3_Wuerfel.jpg/960px-Wismut_Kristall_und_1cm3_Wuerfel.jpg" 
+             alt="Cristal de Bismuto colorido"
+             onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Bismuth_crystal.jpg/640px-Bismuth_crystal.jpg'">
+        <div class="image-caption">🌈 Cristal de Bismuto — cores impressionantes devido à oxidação superficial</div>
+    </div>
+
+    <div class="info-card">
+        <h2>🔍 Descoberta</h2>
+        <div class="discoverer-section">
+            <div class="discoverer-image">
+                <img src="https://images2.conchology.be/biography/medium/19142/photo-1.jpg" 
+                     alt="Claude François Geoffroy"
+                     onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Claude_Geoffroy_the_Younger.jpg/180px-Claude_Geoffroy_the_Younger.jpg'">
+                <p style="margin-top: 10px; font-size: 0.9rem;">Claude François Geoffroy<br>(1729–1753)</p>
+            </div>
+            <div class="discoverer-text">
+                <p><strong>Descobridor:</strong> Claude François Geoffroy (1753).</p>
+                <p>Conhecido desde a Idade Média, foi confundido por muito tempo com chumbo e estanho. Em 1753, Claude François Geoffroy (o Jovem) demonstrou que era um elemento químico distinto através de experimentos sistemáticos. Ele comparou as propriedades do bismuto com o chumbo e o estanho, mostrando diferenças claras no comportamento químico.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-2col">
+        <div class="detail-box">
+            <h3>⚙️ Propriedades</h3>
+            <p>✓ Metal branco-prateado com leve tom rosado.<br>
+            ✓ Frágil e cristalino (forma belos cristais artificiais).<br>
+            ✓ Baixa toxicidade em comparação com outros metais pesados.<br>
+            ✓ Possui a maior resistência elétrica entre os metais e alto efeito Hall.<br>
+            ✓ É diamagnético e expande ao solidificar (como a água).</p>
+        </div>
+        <div class="detail-box">
+            <h3>💡 Utilizações</h3>
+            <p>• Medicamentos (subsalicilato de bismuto: Pepto-Bismol).<br>
+            • Cosméticos e pigmentos (sombras, brilhos).<br>
+            • Ligas de baixo ponto de fusão (substitui chumbo).<br>
+            • Em ímãs permanentes e catalisadores.<br>
+            • Munições ecológicas e anzóis (substituto não tóxico do chumbo).</p>
+        </div>
+    </div>
+
+    <div class="curiosity">
+        <div class="crystal-icon">🔮 ✨ 💎 ✨ 🔮</div>
+        <h2>🌈 Curiosidade deslumbrante</h2>
+        <p>Os <strong>cristais de bismuto</strong> formam estruturas geométricas cúbicas incrivelmente coloridas devido à oxidação superficial. As cores (rosa, azul, verde, dourado, roxo) são fenómenos de interferência de luz na camada de óxido, semelhante ao que ocorre em bolhas de sabão. Esses cristais são muito procurados por colecionadores e artistas de todo o mundo.</p>
+        <p style="margin-top: 12px;">Além disso, o bismuto é o elemento natural com maior efeito diamagnético e é conhecido por ser "quase não tóxico", sendo um excelente substituto ambiental para o chumbo. Curiosamente, apesar de ser estável, o isótopo bismuto-209 tem meia-vida extremamente longa (1,9×10¹⁹ anos), sendo considerado praticamente estável.</p>
+    </div>
+
+    <div class="info-card">
+        <h2>♻️ Sustentabilidade</h2>
+        <p>Por ser um metal de baixa toxicidade, o bismuto substitui o chumbo em diversas aplicações: na fabricação de "chumbo ecológico" em pesca, munições e tubulações. É um metal fascinante tanto para ciência quanto para arte, e seus cristais sintéticos são uma das amostras minerais mais impressionantes da natureza.</p>
+    </div>
+    <footer>Elemento 83 – Bismuto (Bi) | Beleza cristalina e baixa toxicidade</footer>
+</div>
+</body>
+</html>
